@@ -64,3 +64,7 @@ git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/Heart_Disease_Prediction.git
 git push -u origin main
 ```
+## Application Screenshot
+
+![Heart Disease Prediction App](screenshots/heart-disease-app.png)
+
